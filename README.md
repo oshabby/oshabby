@@ -2,7 +2,6 @@ Hi, I'm Ayokunle Saba
 Technology leader and hands-on builder. I lead cloud and AI delivery programs by day, and build production software through Bex Innovation Lab, the AI software lab I co-founded in 2025.
 
 What I do
-
 Lead enterprise cloud and AI programs: migrations, infrastructure modernization, and AI enablement for large organizations
 Architect and build production-grade products with AI-assisted development (Claude, Codex)
 Run a team of engineers and delivery leads, with full responsibility for their growth and output
